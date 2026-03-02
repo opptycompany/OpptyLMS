@@ -1,0 +1,213 @@
+:root {
+    /* Primary Core Colors */
+    --oppty-navy: #001A33;
+    --oppty-orange: #04290f;
+    --oppty-white: #F8FAFC;
+    --oppty-teal: #3d0190;
+    
+    /* Secondary Accent Colors */
+    --accent-dark: #4A4A4A;
+    --accent-light: #CBCBCB;
+    --accent-yellow: #FFFFE3;
+    --accent-blue: #6D8196;
+}
+
+body {
+    background-color: var(--accent-yellow);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    color: var(--oppty-navy);
+}
+
+.app-container {
+    background-color: var(--oppty-white);
+    width: 100%;
+    max-width: 750px;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Strict 20px gap */
+}
+
+.app-header {
+    text-align: center;
+    border-bottom: 2px solid var(--accent-light);
+    padding-bottom: 20px;
+}
+
+h1 {
+    color: black;
+    margin: 0;
+    font-size: 32px;
+}
+
+h2, h3 {
+    color: #5c64f2;
+    margin: 0;
+}
+
+.metrics-section, .input-section, .search-section, .list-section, .admin-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Strict 20px gap */
+    background-color: var(--oppty-white);
+}
+
+.metrics-row {
+    display: flex;
+    gap: 20px; /* Strict 20px gap */
+}
+
+.metric-card {
+    flex: 1;
+    background-color: var(--accent-blue);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Strict 20px gap */
+}
+
+.metric-card h3 {
+    color: var(--accent-yellow);
+}
+
+.metric-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--oppty-white);
+    margin: 0;
+}
+
+.input-group {
+    display: flex;
+    gap: 20px; /* Strict 20px gap */
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 16px;
+    border: 2px solid var(--accent-light);
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+    color: var(--accent-dark);
+    background-color: var(--oppty-white);
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    border-color: var(--oppty-teal);
+}
+
+/* Specific styling for the search box to keep it consistent */
+.search-box {
+    width: 100%;
+}
+
+button {
+    background-color: var(--oppty-teal);
+    color: var(--oppty-white);
+    border: none;
+    padding: 16px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: var(--oppty-navy);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.btn-clear {
+    background-color: var(--oppty-orange);
+    align-self: flex-start;
+}
+
+.btn-clear:hover {
+    background-color: var(--accent-dark);
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Strict 20px gap */
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--accent-dark);
+    color: var(--oppty-white);
+    padding: 16px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.task-text {
+    flex: 1;
+    cursor: pointer;
+}
+
+.task-item.completed {
+    background-color: var(--accent-light);
+    color: var(--accent-dark);
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+}
+
+.task-actions {
+    display: flex;
+    gap: 20px; /* Strict 20px gap */
+    margin-left: 20px;
+}
+
+.edit-input {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 16px;
+    font-family: inherit;
+    border-radius: 4px;
+    border: 2px solid var(--oppty-teal);
+    outline: none;
+}
+
+.btn-edit {
+    background-color: var(--oppty-teal);
+    padding: 10px 18px;
+}
+
+.btn-edit:hover {
+    background-color: var(--accent-blue);
+}
+
+.btn-remove {
+    background-color: var(--oppty-navy);
+    padding: 10px 18px;
+}
+
+.btn-remove:hover {
+    background-color: var(--accent-blue);
+}

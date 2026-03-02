@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Task Manager</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Master Task Manager</h1>
+        </header>
+
+        <section class="metrics-section">
+            <h2>Task Analytics</h2>
+            <div class="metrics-row">
+                <div class="metric-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalCount" class="metric-number">0</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Completed</h3>
+                    <p id="completedCount" class="metric-number">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="input-section">
+            <h2>Add New Activity</h2>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Type your next task here...">
+                <button id="addBtn">Add Task</button>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <h2>Search Activities</h2>
+            <input type="text" id="searchInput" class="search-box" placeholder="Find a specific task...">
+        </section>
+
+        <section class="list-section">
+            <h2>Active Tasks</h2>
+            <ul id="taskList" class="task-list">
+                </ul>
+        </section>
+
+        <section class="admin-section">
+            <h2>System Controls</h2>
+            <button id="clearAllBtn" class="btn-clear">Clear All Tasks</button>
+        </section>
+    </main>
+
+    <script src="todo.js"></script>
+</body>
+</html>
