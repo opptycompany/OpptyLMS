@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sided Layout</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#fff;
+  color:#555;
+}
+img{
+  width:100%;
+  display:block;
+}
+
+/* ===== MAIN LAYOUT ===== */
+main{
+  display:grid;
+  grid-template-columns:38% 62%;
+  min-height:100vh;
+}
+
+/* ===== LEFT PANEL ===== */
+aside{
+  background:#9fd0ff;
+  padding:60px 40px;
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+}
+
+aside p{
+  font-size:14px;
+  line-height:1.6;
+}
+
+.blue-box{
+  background:#cfe7ff;
+  padding:25px;
+}
+
+.contact-card{
+  background:#cfe7ff;
+  padding:25px;
+  font-size:13px;
+}
+.contact-card p{
+  margin-bottom:10px;
+}
+
+/* ===== RIGHT PANEL ===== */
+section{
+  padding:70px 60px;
+}
+
+/* ===== HEADER ===== */
+header h1{
+  color:#7ab9ff;
+  font-size:34px;
+  letter-spacing:2px;
+}
+header span{
+  font-size:12px;
+  color:#aaa;
+}
+
+/* ===== CONTENT ===== */
+article{
+  margin-top:40px;
+}
+article h2{
+  font-size:18px;
+  margin-bottom:10px;
+}
+article p{
+  font-size:14px;
+  line-height:1.7;
+}
+
+/* ===== IMAGE ROW ===== */
+.image-row{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:25px;
+}
+
+/* ===== ROLLOVERS ===== */
+figure{
+  position:relative;
+  overflow:hidden;
+}
+figure img{
+  transition:.4s;
+}
+figure:hover img{
+  transform:scale(1.1);
+}
+figcaption{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.45);
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:11px;
+  letter-spacing:1px;
+  opacity:0;
+  transition:.4s;
+}
+figure:hover figcaption{
+  opacity:1;
+}
+
+/* ===== FORM ===== */
+form{
+  margin-top:40px;
+}
+input,textarea{
+  width:100%;
+  border:none;
+  border-bottom:1px solid #ccc;
+  padding:10px 5px;
+  margin-bottom:20px;
+}
+button{
+  padding:10px 25px;
+  border:1px solid #aaa;
+  background:none;
+  cursor:pointer;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  margin-top:50px;
+  font-size:11px;
+  color:#aaa;
+  text-align:center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  main{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<!-- LEFT BLUE SIDE -->
+<aside>
+
+  <p>
+    Aenean eget dignissim elit. Donec tincidunt libero
+    metus fermentum. Aliquam erat volutpat.
+  </p>
+
+  <img src="https://picsum.photos/500/300?1">
+
+  <div class="blue-box">
+    <h2>Fusce a porttitor augue</h2>
+    <p>
+      Quisque rutrum dapibus odio vitae tincidunt.
+      Etiam sollicitudin augue non porta.
+    </p>
+  </div>
+
+  <img src="https://picsum.photos/500/280?2">
+
+  <div class="contact-card">
+    <p>☎ 010-020-0340</p>
+    <p>✉ info@company.com</p>
+    <p>📍 630 Something Street</p>
+  </div>
+
+</aside>
+
+<!-- RIGHT WHITE SIDE -->
+<section>
+
+<header>
+  <h1>SIDED</h1>
+  <span>new theme just for you</span>
+</header>
+
+<article>
+  <h2>Our Place</h2>
+  <p>
+    Sided Bootstrap v4.2.1 template has 3 HTML pages.
+    Suspendisse porttitor sollicitudin nisi et bibendum.
+    Donec a semper ante.
+  </p>
+</article>
+
+<img src="https://picsum.photos/700/300?3">
+
+<article>
+  <h2>Beautiful Rollovers</h2>
+
+  <div class="image-row">
+    <figure>
+      <img src="https://picsum.photos/300/200?4">
+      <figcaption>MISSY DUKE</figcaption>
+    </figure>
+    <figure>
+      <img src="https://picsum.photos/300/200?5">
+      <figcaption>MISSY DUKE</figcaption>
+    </figure>
+    <figure>
+      <img src="https://picsum.photos/300/200?6">
+      <figcaption>MISSY DUKE</figcaption>
+    </figure>
+    <figure>
+      <img src="https://picsum.photos/300/200?7">
+      <figcaption>MISSY DUKE</figcaption>
+    </figure>
+  </div>
+
+  <p style="margin-top:20px;">
+    Description text for beautiful rollovers using text color
+    and opacity layers.
+  </p>
+</article>
+
+<form>
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Email">
+  <textarea rows="3" placeholder="Message"></textarea>
+  <button>Send</button>
+</form>
+
+<footer>
+  © 2025 Company Name
+</footer>
+
+</section>
+
+</main>
+
+</body>
+</html>
